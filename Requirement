@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow==2.12.0
+keras
+opencv-python
+streamlit
+Pillow
+seaborn
+flask
+os
+TensorBoard
+Optuna
+Gunicorn (Green Unicorn) and Waitress
+werkzeug.utils
